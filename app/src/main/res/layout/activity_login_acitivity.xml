@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/main">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="@string/developer"
+        android:layout_gravity=""
+        android:layout_marginStart="56dp"/>
+    <EditText
+        android:id="@+id/lEditUsername"
+        android:layout_width="300dp"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content"
+        android:hint="@string/developer"
+        android:inputType="text"
+        android:autofillHints="@string/developer"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="@string/txtpass"
+        android:layout_gravity=""
+        android:layout_marginStart="56dp"/>
+    <EditText
+        android:id="@+id/lEditPassword"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:hint="@string/Password"
+        android:inputType="textPassword"
+        android:autofillHints=""/>
+
+    <Button
+        android:id="@+id/buttonlogin"
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        android:text="@string/login"
+        android:layout_gravity="center_horizontal"/>
+
+</LinearLayout>
