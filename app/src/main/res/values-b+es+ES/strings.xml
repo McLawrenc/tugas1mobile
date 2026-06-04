@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">tes001</string>
+    <string name="developer">Username</string>
+    <string name="Password">Password</string>
+    <string name="txtpass">Password</string>
+    <string name="conpass">Confirm Password</string>
+    <string name="txtconpass">Confirm Password</string>
+    <string name="fullname">Full Name</string>
+    <string name="txtfullname">full Name</string>
+    <string name="login">login</string>
+    <string name="reigster">register</string>
+    <string name="txtuser">Username</string>
+    <!--    <string name=""-->
+    <string name="hello">hola mundo</string>
+</resources>
