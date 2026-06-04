@@ -10,5 +10,6 @@
     <string name="login">login</string>
     <string name="reigster">register</string>
     <string name="txtuser">Username</string>
-<!--    <string name=""-->
+    <string name="hello">hello</string>
+    <!--    <string name=""-->
 </resources>
