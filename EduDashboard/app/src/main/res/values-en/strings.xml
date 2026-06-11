@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">EduDashboard</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_account">Account</string>
+    <string name="header_title">EduDashboard</string>
+    <string name="btn_lang">[ EN ]</string>
+
+    <!-- Dashboard -->
+    <string name="materi_title">Course Material Summary:</string>
+    <string name="materi_list">- Layout &amp; View (ConstraintLayout)\n- ViewBinding Interaction\n- Intent (Explicit &amp; Implicit)\n- Localization\n- Fragment Lifecycle</string>
+    <string name="btn_docs">OPEN DOCUMENTATION</string>
+
+    <!-- Account -->
+    <string name="label_name">Student Name:</string>
+    <string name="hint_name">Input Name</string>
+    <string name="label_nim">Student ID (NIM):</string>
+    <string name="hint_nim">Input NIM</string>
+    <string name="label_ipk">Target GPA:</string>
+    <string name="hint_ipk">Target GPA (0.00 - 4.00)</string>
+    <string name="btn_save">SAVE PROFILE</string>
+    <string name="error_empty">This field cannot be empty</string>
+    <string name="error_ipk">GPA must be between 0.00 - 4.00</string>
+
+    <!-- Detail -->
+    <string name="title_detail">Account Summary</string>
+    <string name="success_save">Data Saved Successfully!</string>
+    <string name="display_name">Name : %1$s</string>
+    <string name="display_nim">NIM : %1$s</string>
+    <string name="display_ipk">Target GPA This Semester : %1$.2f</string>
+    <string name="error_no_browser">No browser found</string>
+</resources>
