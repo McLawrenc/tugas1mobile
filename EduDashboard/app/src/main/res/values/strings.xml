@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">EduDashboard</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_account">Akun</string>
+    <string name="header_title">EduDashboard</string>
+    <string name="btn_lang">[ ID ]</string>
+
+    <!-- Dashboard -->
+    <string name="materi_title">Ringkasan Materi Kuliah:</string>
+    <string name="materi_list">- Layout &amp; View (ConstraintLayout)\n- ViewBinding Interaction\n- Intent (Explicit &amp; Implicit)\n- Localization\n- Fragment Lifecycle</string>
+    <string name="btn_docs">BUKA DOKUMENTASI</string>
+
+    <!-- Account -->
+    <string name="label_name">Nama Mahasiswa :</string>
+    <string name="hint_name">Input Nama</string>
+    <string name="label_nim">NIM :</string>
+    <string name="hint_nim">Input NIM</string>
+    <string name="label_ipk">IPK Target :</string>
+    <string name="hint_ipk">Target IPK (0.00 - 4.00)</string>
+    <string name="btn_save">SIMPAN PROFIL</string>
+    <string name="error_empty">Field ini tidak boleh kosong</string>
+    <string name="error_ipk">IPK harus antara 0.00 - 4.00</string>
+
+    <!-- Detail -->
+    <string name="title_detail">Ringkasan Akun</string>
+    <string name="success_save">Data Berhasil Disimpan!</string>
+    <string name="display_name">Nama : %1$s</string>
+    <string name="display_nim">NIM : %1$s</string>
+    <string name="display_ipk">Target IPK Semester Ini : %1$.2f</string>
+    <string name="error_no_browser">Browser tidak ditemukan</string>
+</resources>
